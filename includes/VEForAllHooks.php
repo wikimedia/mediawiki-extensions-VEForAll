@@ -2,10 +2,8 @@
 
 namespace VEForAll;
 
-use ExtensionRegistry;
 use MediaWiki\MediaWikiServices;
 use OutputPage;
-use Skin;
 
 class VEForAllHooks {
 
@@ -145,26 +143,6 @@ class VEForAllHooks {
 			]
 		]
 	];
-
-	/**
-	 * Implements BeforePageDisplay hook.
-	 * See https://www.mediawiki.org/wiki/Manual:Hooks/BeforePageDisplay
-	 *
-	 * @param OutputPage $output OutputPage object
-	 * @param Skin $skin Skin object that will be used to generate the page
-	 */
-	public static function onBeforePageDisplay( $output, $skin ) {
-		$services = MediaWikiServices::getInstance();
-		if ( !(
-			ExtensionRegistry::getInstance()->isLoaded( 'MobileFrontend' ) &&
-			$services->getService( 'MobileFrontend.Context' )
-				->shouldDisplayMobileView()
-		) ) {
-			$output->addModules( [
-				'ext.veforall.core.desktop'
-			] );
-		}
-	}
 
 	/**
 	 * @param array &$vars

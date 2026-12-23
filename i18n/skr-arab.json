@@ -1,0 +1,20 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"veforall-desc": "ایکسٹینشناں کیتے VisualEditor شامل کرݨ دی لائبریری",
+	"veforall-switch-editor-tool-title": "وکی متن ایڈیٹر تے ونڄو",
+	"apihelp-veforall-parsoid-utils-summary": "متن وکی متن توں HTML تے واپس بدلو",
+	"apihelp-veforall-parsoid-utils-param-from": "'html' یا 'wikitext'",
+	"apihelp-veforall-parsoid-utils-param-to": "'html' یا 'wikitext'",
+	"apihelp-veforall-parsoid-utils-param-content": "بدلݨ آلا مواد",
+	"apihelp-veforall-parsoid-utils-param-title": "مواد رکھݨ آلے صفحے دا عنوان",
+	"apihelp-veforall-parsoid-utils-param-pageid": "مواد رکھݨ آلے صفحے دی صفحہ ID",
+	"apihelp-veforall-parsoid-utils-example-1": "blah وکی متن توں html وچ بدلو",
+	"veforall-api-error-unsupported-conversion": "'$1' توں '$2' وچ تبدیلی دی حمایت کائنی ہے۔",
+	"veforall-api-error-unsupported-parser-conversion": "'$1' توں '$2' وچ تبدیلی دی حمایت بنیادی پارسر کائنی کریندا۔",
+	"veforall-api-error-parsoid-error": "عنوان $4 نال جُڑے مواد دی $2 توں $3 تبدیلی کیتے $1 کوں درخواست ناکام تھی ڳئی: $5",
+	"veforall-form-instances-not-minimized": "سافٹ ویئر دیاں حداں دی وجہ توں، ایہ فارم بھیڄݨ توں پہلے کجھ بند ڈبے کھولݨے پئے۔ مہربانی کر تے ہݨ فارم وَل بھیڄو۔"
+}
